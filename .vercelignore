@@ -1,7 +1,14 @@
+.git/
+node_modules/
+dist/
 server/
+supabase/
+render.yaml
 .vercel/
 .env
 .env.*
+*.tsbuildinfo
+.DS_Store
 Rathore_Surgical_Full_Catalogue.pdf
 promt 2/
 promt 3/
