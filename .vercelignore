@@ -1,0 +1,8 @@
+server/
+.vercel/
+.env
+.env.*
+Rathore_Surgical_Full_Catalogue.pdf
+promt 2/
+promt 3/
+*.md

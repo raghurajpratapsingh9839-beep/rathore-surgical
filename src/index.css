@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --rs-obsidian: #050507;
+    --rs-charcoal: #0b0c10;
+    --rs-surface: #11131a;
+    --rs-silver-100: #f4f5f7;
+    --rs-silver-300: #cbd5e1;
+    --rs-silver-500: #94a3b8;
+    --rs-gold: #d4af37;
+    --rs-gold-light: #f3d578;
+    --rs-gold-dark: #9a761c;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+    background-color: #050507;
+    color: #f4f5f7;
+    overflow-x: clip;
+  }
+
+  @media (min-width: 640px) {
+    html {
+      scroll-padding-top: 84px;
+    }
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-tap-highlight-color: rgba(212, 175, 55, 0.2);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Luxury gold + silver micro-grid echoing precision CAD instrumentation */
+.bg-luxury-grid {
+  background-image:
+    linear-gradient(to right, rgba(212, 175, 55, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 232, 240, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.bg-silver-sheen {
+  background: linear-gradient(
+    115deg,
+    #8e95a3 0%,
+    #ffffff 24%,
+    #b6becb 46%,
+    #f8fafc 68%,
+    #8a92a0 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: silverSweep 7s linear infinite;
+}
+
+.bg-gold-sheen {
+  background: linear-gradient(
+    110deg,
+    #9f7922 0%,
+    #f6de8a 30%,
+    #d4af37 55%,
+    #fff1b8 75%,
+    #a57d24 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: silverSweep 6s linear infinite;
+}
+
+.btn-gold-metallic {
+  background: linear-gradient(135deg, #f3d578 0%, #d4af37 48%, #b38722 100%);
+  color: #060608;
+  box-shadow:
+    0 10px 30px -10px rgba(212, 175, 55, 0.45),
+    inset 0 1px 0 rgba(255, 250, 220, 0.55);
+}
+
+.btn-gold-metallic:hover {
+  background: linear-gradient(135deg, #fbe49a 0%, #e1bd46 48%, #c5962a 100%);
+  box-shadow:
+    0 14px 34px -8px rgba(212, 175, 55, 0.58),
+    inset 0 1px 0 rgba(255, 255, 240, 0.7);
+}
+
+.btn-silver-metallic {
+  background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 52%, #94a3b8 100%);
+  color: #060608;
+  box-shadow:
+    0 8px 24px -10px rgba(226, 232, 240, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.btn-silver-metallic:hover {
+  background: linear-gradient(135deg, #ffffff 0%, #e2e8f0 52%, #adb8c9 100%);
+}
+
+@keyframes silverSweep {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+@keyframes cinematicReveal {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.985);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.animate-cinematic-reveal {
+  animation: cinematicReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .bg-silver-sheen,
+  .bg-gold-sheen,
+  .animate-cinematic-reveal {
+    animation: none !important;
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Custom luxury scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2d38;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}

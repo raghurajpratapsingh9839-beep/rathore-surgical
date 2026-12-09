@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: rathore-surgical-api
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: server
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SERVE_FRONTEND
+        value: "false"
+      - key: CORS_ORIGIN
+        value: https://rathore-surgical.vercel.app
+      - key: SUPABASE_STORAGE_BUCKET
+        value: product-images
+      - key: JWT_EXPIRES_IN
+        value: 8h
+      - key: COOKIE_NAME
+        value: rs_admin_token

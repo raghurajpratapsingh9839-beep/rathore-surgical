@@ -1,0 +1,14 @@
+node_modules/
+dist/
+server/dist/
+server/node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+*.tsbuildinfo
+public/uploads/
+.DS_Store
+promt 2/
+promt 3/
+Rathore_Surgical_Full_Catalogue.pdf
